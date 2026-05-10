@@ -1,0 +1,109 @@
+
+
+<!-- 
+✅ DOM Properties kya hoti hain?
+DOM properties wo hoti hain jo kisi selected HTML element par apply hoti hain -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+  
+    <title>DOM Learning</title>
+
+
+    <style>
+        
+        .bg{
+            background-color: #212121;
+            color: aliceblue;
+        }
+        
+        
+
+    </style>
+</head>
+<body class='bg'>
+    
+<div>
+    <h1  id="title"  class="heading"> DOM learning on chai aur code 
+    </h1>
+
+<p>Lorem ipsum dolor sit amet.</p>
+</div>
+<ul class="bohtkuch">
+
+    lists ha 
+    <li class="list">one</li>
+    <li class="list">two</li>
+    <li class="list">three</li>
+    <li class="list">four</li>
+</ul>
+
+</body>
+</html>
+
+
+<!-- ******getElementsByClassName******
+
+dekh bhai very imp ha jab bhi getElementsByClassName krenge ham to bhai bhale hi ek hi class kyun ho ppoore document mein fir bhi yeh method hamesha hamein htmlcollection hi return krega aur just like nodelist yeh bhi quite similar to the array hota hai to ismein bhi pehli class access krni ha to same as array u know ek variable mein store krenge aur uske baad [0 ] wagaara krke hi access krenge bhai aur kya
+
+uske baad yeh ek alag object ki tarah dekha jaa sakta ha to dots lagaake baaki is particular ke attributes ko access kr sakte ha just like properties but bhai agar ek class ke andar baaaki aur bhi alag classes ho unhe accesss nhi kr sakte ha . lagaake unko again aisa dekha jaayega ki ab yeh class poori ek document ha aur iske andar aur classes ha to jaise document ke andar classes wagaara ke help se access krte ha waise hi yaha bhi krenge bhale hi ab tum chahe querySelector se kro ya kisi aur se samjh rhe ho n bhai mere 
+
+
+-->
+
+<!--   *******DIFFERENT METHODS OF DOM*******
+
+
+
+ ->getElementById('')
+ ->getElementsByClassName('')<- jab argument ki tarah jaayega to bhai string hi consider kiya jaayega 
+
+ ->.style.backgroundColor=""<-styling syntax ha 
+
+ ->getAttribute("class")<-see class attribute chahiye to bhai class hi likhte ha but agar as a method use hona hota ha tab className likhte ha bhai (yeh bhai element milne ke baad krte h samjh rha n )
+
+ ->setAttribute("class",'jo bhi naam dena ha vo console mein set ho jaayega ')
+
+
+ ->DOM IS VERY USEFUL FOR MAKING WEBPAGES MORE INTERACTIVE AUR BHAI RUNTIME STYLING KE LIYE BHI 
+
+ ->.innerText(jo content kisi bhi tag ka web page mein display ho rha hoga vhi console mein show krega )
+
+ ->.textContent(jo content actual html mein likha hua ho bhale hi vo web page mein hidden ho vo bhi console mein show rega bhai mere )
+
+ ->.innerHTML (yeh agar kisi tag ke andar koi aur tags bhi honge vo bhi console mein display krega unhe bhai )
+
+
+ ->see u can also select the elements by querySelector('')<-ismein agar class access krni hogi to .lagaake hi access krenge just like css and agar id access krni hogi to # lagaake hi access krenge bhai mere or yeh us naam ki pehli class ya id ya tag jo bhi hoga use access kr legi 
+
+
+ ->ek hota ha querySelectorAll('')<-ismein bhai us particular naam ke jitne bhi honge web page pr sab access ho jaayenge or as a NODELIST aayenge hamaare paas (ab yeh array type hi hota ha exact array nhi but array type to ismein bas array ka jo [0]<-yeh method hota ha access krne ka elements vo use kr sakte ha to access what ever no. of element we want to baaki in NODELIST  we can also use forEach method for iteration samjh rhe ho n )
+ 
+ ->now in getElementsByClassName('')<-in this method bhai mere  we get HTMLcollection bhai yeh bhi array ka vhi index waala method deta ha to access but forEach() method nhi deta ha bhai 
+
+
+ ->aur bhai yeh jitne bhi nodelist ho ya fir HTML collectionm ho bhai isko array mein convert krenge agar to .from () hi use krenge usi se ho sakta ha u know why wht's the difference between .of() and .from() method very clearly yrr hain nto koi 
+
+
+
+->bahi jab loop lagayenge lagaa koi bhi sakte ha but ham forEach hi lagaa rhe hote ha bhai to yrr aur ek saath multiple properties agar lagaani ha to u know single property to kaise lagaani ha multiple krni ha to beech mein comma (,) bhi lagaa sakte ha but more professional or say relevant would be to use semi-colon(;)
+
+
+
+
+->in javascript jab ham style kr rhe hote ha kisi web page ke element ko to bhai backgroundColor aise dete ha jabki jab ham html ya css mein backgroundcolor dena hota ha to background-color<-yeh syntax hota ha 
+
+
+
+ --> 
+
+
+
+
+<!-- agr class as a oject use hogi to bhai className likhenge but jab as a string in function jaayegi to bhai class likhenge keval -->
+
+
+<!-- aur yeh jo attributes hote ha n bhai naam hi to hote ha to as a string hi treat kiye jaa rhe hote ha -->

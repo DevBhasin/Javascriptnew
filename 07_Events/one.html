@@ -1,0 +1,197 @@
+
+<!--
+
+
+*********SOME IMP TAGS JO THODE CONFUSE KR RHE THE MUJHE********
+
+
+//yeh sab basically form submit krne ke liye hi hote ha bhai mere 
+
+
+<button type="submit"> submit now</button>
+<button type="reset">reser</button>
+
+<intput type="button" value ="submit" id="">
+
+  <intput type="reset" value="reset" id="">//id complimentary h bhai 
+    
+    
+
+  ->  BAAKI HAR  BASIC INPUT TAG MEIN NAME AUR ID ATTRIBUTE  COMMON RAHEGA 
+
+
+
+
+
+-->
+
+
+
+
+<!--   
+
+->jo thoda boht confusion tha clear ho hi gya ha almost bhai as such koi chaap nhi ha yrr 
+
+
+see onclick ek event ha tum samjh lo bas ok 
+jo ki tb kaam krta ha jab koi image,button etc. click hote ha  
+isko jab html tags ke andar hi use kiya jaata ha bhai mere to yr yeh as an attribute act krte ha aur u know jitne bhi attributes ham dete ha in html tags bhai vo sab =""  <-is form mein hi de rhe hote ha samjh rhe ho n buddy to in case of defining onclick in html tags 
+
+syntax is ->  onclick="alert('clicked something')"; here clicked something is in single quote kyunki agar usko bhi double quote mein daal denge to browser confuse ho jaayega ki string end kaha ho rhi ha
+
+
+in case of defining onclidk in javascript now u know very well kuch bhi html mein changes krna ha to dom come in to place aur dom ke apne jo methods ha bhai mere vo u know to access krenge jismein bhi yeh onclick lagaana hai uske baad u know jaise ki baaaki events apply kr rhe hote ha using dot(.)operator vo krenge bhai mere uske baad =function(){
+alert("jo bhi warning deni hai")// see alert is an inbuilt js function bhai aur inside the funciton ham keval execute kr rhe ha is function ko mtlb calling kr rhe ha us in-built function ki bas
+
+
+samjh aa gya n 
+
+
+
+
+}
+
+-->
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+</head>
+<body style="background-color: #414141; color:aliceblue;">
+    
+<div>
+    <ul id="images">
+        <li><img src="https://images.pexels.com/photos/16105771/pexels-photo-16105771.jpeg" alt="" id="snake"  width="200px"></li>
+
+
+
+    <!--      <li><img src="https://images.pexels.com/photos/32577893/pexels-photo-32577893.jpeg" alt="" id="butterfly"  width="200px" onclick="alert('u clciked butterfly')"></li>
+
+
+    -->
+        <li><img src="https://images.pexels.com/photos/32577893/pexels-photo-32577893.jpeg" alt="" id="butterfly"  width="200px" ></li>
+    
+
+        <!--  see yeh tag ke andar likhne waala method outdated hi ha samajh lo kyunki jabboht saare elemnets honge tab kaha dhondte firoge aur kitno mein likhoge 
+          
+        aur ismein as a strribute hi kaam kr raha hota ha bhai onlcik isliye  onclick="alert('')" yeh syntax likhte ha ham 
+
+        -->
+
+
+
+        <li><img src="https://images.pexels.com/photos/29417149/pexels-photo-29417149.jpeg" alt="" id="girl"  width="200px"></li>
+        <li><img src="https://images.pexels.com/photos/32573408/pexels-photo-32573408.jpeg" alt="" id="beach"  width="200px"></li>
+
+<li><a style="color:#ecdede;" href="https://google.com"  id="google">Google</a></li>
+
+
+</ul>
+
+
+    
+
+
+
+</div>
+
+</body>
+
+
+<script>
+
+
+//u know n jitni bhi manipulation ham krte ha in the html elemnt vo sb javascript ke thorugh agar krte ha to usko bhai DOM hi kehte hai and u know hoe to select ,create,edit,remove the elements of the html using javascript very well ha n bacche mere jo ki boht fun tha kasam se yrr 
+
+//ab bhai mere yrr jo kuch bhi tune sikha ha edit,remobe and all that ab bhai vo kisi logic based hi krenge n ham koi conidition lagaake and all that 
+
+//yahi role aata h events ka bhai mere events mein mtlb hm jo bhi modifications kr rhe hote ha in the web page javascript k ethough vo based on some events kr rhe hote ha jaise maanlo agar kisi button p rclick ya hover hoga to bhai color change ho jaayega and all that jo bhi manipulation ho yrr 
+
+
+
+
+// document.getElementById('beach').onclick=function(){
+//     alert("beach img clicked");
+// }    //this is again a way but yeh bhi utna effective nhi ha kyunki jyaada properties offer nhi krta ha yeh 
+
+
+//now comes addEventListener()
+
+
+// document.getElementById('girl').addEventListener('click',function(e){
+//     alert("girl img clicked")
+// },false)
+
+
+
+//false by default hota ha iska mtlb hota ha bubbling aur agar true kr deneg to uska mtlb ho jaayega catching in bubbling agar same element pr intentionally ya unintentionally do event lg rhe honge yrr to bhai by default bubbling hoti ha mtlb jo main element pr event ya function agaa hoga vo pehle kaam krta hauske baad jo uske parentNode pr function ya event lgaa hota havo chalta ha but agr ham false ki jagah catching kr deneg to bhai ulta ho jayega pehle parentNode ka chalega than bhai us particular element ka chalega 
+
+//yaha pr jo e hota ha usko tum class ka jaise koi object hota ha jiski madad se dot(.) operator ki help se us particular class ki properties ko access krte ha waise hi yaha yeh jo "e" ha yeh event ka object hota ha jiski madad se event ki baaki properties ko access krte ha ham need aane pr 
+
+
+// document.querySelector("#butterfly").addEventListener('mousemove',function(e){
+
+//     e.preventDefault();//yeh bhai mere browser ke effect ko rokega mtlb ki agar mousemove krne se brwoser mein kuch ho rha hota to usko prevent krta yh
+
+
+//     console.log(e.clientX);
+    
+// })
+
+
+// const snake=document.querySelector('#snake').parentElement;
+// console.log(snake)
+
+//yeh global variablr ha n bhai toisko ham kahi bhi use kr sakte h u know n bhai bery well about scope 
+
+
+
+//dekh bhai kuch event hone pr cheeje select krni ha to bhai mere event object ki to need padhegi hi yrr as such koi chaap nhi ha uske baad tum apna parentNode ya children wagaara lagaa sakte ho
+
+
+
+
+// document.querySelector("#butterfly").addEventListener('click',function(e){
+
+//     e.target.parentElement.remove()
+
+// })
+
+
+
+
+
+document.querySelector("#images").addEventListener('click',function(e){
+e.preventDefault()//u know n yeh browser pr agar koi action ho rha hota ha usko prevent krta ha bhai mere 
+
+    const li=e.target.parentElement//target ka mtlb hota ha jaha tum event perform kr rhe ho in browser 
+
+if(li.tagName==='LI')//tagName jo ha vo uppercase mein return krta ha bhai mere krta string mein hi ha return ab bhai 
+{
+    li.remove()
+}
+
+
+})
+
+
+
+
+</script>
+
+
+
+
+
+
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #212121; color:whitesmoke">
+    <div class="parent">
+        <div class="day">Monday</div>
+        <div id="day">Tuesday</div>
+       <div id="day">Wednesday</div>
+       <div class="day">Thursday</div>
+    </div>
+
+
+
+
+<!-- <div class="parent">
+    <h1>Hello</h1>
+    <p>Welcome</p>
+    <div>Another div</div>
+</div>
+
+
+ ✅ Yahaan:
+<div class="parent"> → Parent
+
+Uske andar ke 3 elements:
+
+<h1> ✅ Child
+
+<p> ✅ Child
+
+<div> ✅ Child -->
+
+
+</body>
+
+
+<script>
+
+const parent=document.querySelector('.parent')
+
+console.log(parent);
+console.log(parent.children);//HTML collection dega bhai yeh 
+    console.log(parent.children[0].innerText);
+
+    for( let i=0;i<parent.children.length;i++)
+{
+    if(i%2===0)
+{
+    console.log(parent.children[i].style.color="skyblue");
+    
+}
+else
+{
+     console.log(parent.children[i].style.color="purple");
+    
+}
+}
+    
+
+console.log(parent.firstElementChild)
+console.log(parent.lastElementChild)
+
+
+const dayone=document.querySelector(".day")
+console.log(dayone.nextElementSibling);
+//previousElementSibling
+
+const daytwo=document.querySelector("#day")
+console.log(daytwo);
+console.log(daytwo.parentElement);
+
+console.log(parent.childNodes);//Text nodes (e.g. whitespaces, line breaks)
+
+
+
+
+
+</script>
+
+
+<!--  
+
+-> (NORMAL FOR LOOP APPLICABLE )bhai yeh jo HTML collection hote ha aur nodeist hote ha bhai yeh ismein ham array ke methods or say array specific jo loops hamne padhe hai vo use nhi kr sakte ha but bhai as u know ki yeh dono hi bhai mere array jaise ha to isse pehle u studied ki yeh dot(.)operator waal element accessing method use kr sakte ha similarly ab kyunki yeh array jaisa method ha we can apply normal for loop on them bhai 
+
+
+->
+
+-->
+
+</html>

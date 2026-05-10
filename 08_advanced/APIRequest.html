@@ -1,0 +1,70 @@
+<!--                  API
+
+->             Application Programming Interface
+->                USED FOR
+
+*Exchange of data 
+*Backend logic secure rakhne ke liye 
+*Client aur server ko connect krne ke liye 
+
+
+API padhne ke liye ek hai JSON formatter krke usmein u can study the APIs more easily bhai 
+
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Request</title>
+</head>
+<body style="background-color: #212121;">
+    
+</body>
+
+
+<script>
+
+const requestUrl="https://api.github.com/users/hiteshchoudhary"
+
+
+const xhr=new XMLHttpRequest()//yeh ek in-built js object hota ha bhai mere jiska use server se data mangne ya bhejne ke liye kiya jaata ha brother  
+
+xhr.open('GET',requestUrl)//open ek state ha bhai mere ismien hi ham api mein request send krte ha 
+
+
+xhr.onreadystatechange=function()
+{
+console.log(xhr.readyState)
+
+if(xhr.readyState===4){
+    const data=JSON.parse(this.responseText)
+}
+}
+
+xhr.send();
+
+
+
+
+
+
+</script>
+
+
+</html>
+
+
+
+
+
+
+<!-- Feature	GET	POST
+📤 Purpose	Server se data maangna	Server ko data bhejna
+🔍 Visibility	URL ke andar hi dikhta hai	Data body ke andar chhupa hota hai
+🔐 Secure?	❌ Kam secure (visible in URL)	✅ Zyada secure (hidden in body)
+📦 Payload	Chhota (query string)	Bada (JSON, form, file, etc.)
+🌐 Use case	Read-only data (e.g. profile)	Login, signup, form submi -->

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM | CHAI AUR CODE </title>
+</head>
+<body style="background-color: #212121; color:whitesmoke">
+    
+</body>
+
+<script>
+
+const div=document.createElement('div')
+
+console.log(div);
+
+div.className="krna"
+div.id="true"
+div.title="element create ho rha ha bhai"
+
+div.style.backgroundColor="purple"
+div.style.color="skyblue"
+
+
+//div.innerText="this is a div" (yeh bhi ek method ha bhai mere u know )
+
+
+const text=document.createTextNode("this is a div");//simple hi ha n u know ki DOM ke tree type model hota ha u have complete image of it ab ismein kya kr rhe ha ham ek document jo main cheej ha meri jaha sab kuch ho rha h jaha html ka structure hamne banaa rakha hai usmein ham ek textnode create kr rhe ha u know ki har ek element bhi apne aap mein ek node hi hota ha it's just a technical term obvious ha yeh term javascript mein bhi diya gya ha uske baad u=iska hamne ek variable mein store kr liya 
+div.appendChild(text)//uske baad u know n ki maan lo jab elements select krte the uske baad hi baaki ki properties lagaa rhe hote the ham hain n bhai but since ismein to ham khud hi ek element banaa rhe hai jo ki div h to seedha property lagaa sakte ha uspr .appendChild lagaa di jo kya kr rhi ha div ke andar ek textnode naam ka child append kr rhi hai mtlb ki insert kr rhi hai 
+
+document.body.appendChild(div)//uske baad ab hamara div element poora banke tyaar ho gya ha bhai usko hamne document jo ki again the starting point h hamare web page ka uske baad dot(.)operator lagaake uski body  access kri uske baad usmein hamne div jo ki ek element h usko append kr diya 
+//body isliye access ke reh ha bhai kyunki u know n ki in html saara kaam body tag ke under hi ho raha hota ha bhai mere isliye jo bhi ham element create kr rhe ha vo bhi to body mein hi hoga bhai 
+
+
+
+</script>
+
+
+
+
+<!--bhai jo setAttribute hota ha yeh bhai seedah ek nyi value banaa deta ha balki jab ham div.something krte ha  to bhai pehle yeh jo dot (.)operator hota ha n bhai yeh pehle reference laata ha u know n har ek element ke paas poori nodelist hoti ha uske baad bc overwrite krta ha to ek cycle jaada  lagti ha-->
+
+
+
+</html>
